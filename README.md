@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.gif" alt="Sagar Kapri Banner" width="100%" />
+  <img src="banner.gif.gif" alt="Sagar Kapri Banner" width="100%" />
 </p>
 
 <p align="center">
