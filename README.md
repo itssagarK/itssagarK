@@ -1,21 +1,8 @@
 <p align="center">
-  <img src="banner.gif.gif" alt="Sagar Kapri Banner" width="100%" />
+  <img src="banner.gif.gif" alt="Sagar Kapri Banner" height="90%" width="100%" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/itssagarK">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.linkedin.com/in/sagar-k-74a5ab359">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:sagarkapri321@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <img src="https://img.shields.io/badge/Discord-ragas.k-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
-</p>
-
----
+<br>
 
 ## About
 
@@ -89,14 +76,44 @@ A practical tool designed to analyze whether your plans will actually work based
 
 ---
 
-<picture>
-  <source media="(max-width: 600px)" srcset="https://readme-store.coldempire.de/heading.svg?text=Languages+and+streak&style=swoosh&theme=shuffle&crop=390&deck=itssagarK">
-  <img src="https://readme-store.coldempire.de/heading.svg?text=Languages+and+streak&style=swoosh&theme=shuffle&deck=itssagarK" width="100%" alt="Languages and streak">
-</picture>
+## GitHub Stats
+
+<table align="center">
+<tr>
+<td>
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=itssagark&show_icons=true&theme=tokyonight&hide_border=true" width="400"/>
+</td>
+<td>
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=itssagark&layout=compact&theme=tokyonight&hide_border=true" width="400"/>
+</td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://readme-store.coldempire.de/languages.svg?user=itssagarK&theme=shuffle&deck=itssagarK&style=bar" width="49%" alt="My most used languages">
-  <img src="https://readme-store.coldempire.de/streak.svg?user=itssagarK&theme=shuffle&deck=itssagarK&style=rings" width="49%" alt="My streak, longest run and total">
+<img src="https://streak-stats.demolab.com?user=itssagark&theme=tokyonight&hide_border=true" width="820"/>
 </p>
 
-<img src="https://readme-store.coldempire.de/divider.svg?style=stars&theme=shuffle&deck=itssagarK" width="100%" alt="">
+---
+
+## Activity
+
+<p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=itssagarK&theme=github-compact&hide_border=true"/>
+</p>
+
+---
+
+## Connect
+
+<p align="center">
+  <a href="https://github.com/itssagarK">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/sagar-k-74a5ab359">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:sagarkapri321@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <img src="https://img.shields.io/badge/Discord-ragas.k-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"/>
+</p>
