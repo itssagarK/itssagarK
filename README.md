@@ -74,8 +74,8 @@ A practical tool designed to analyze whether your plans will actually work based
 
 ---
 
-<!-- ## GitHub Stats
-
+## GitHub Stats
+<!-- 
 <table align="center">
 <tr>
 <td>
@@ -85,21 +85,21 @@ A practical tool designed to analyze whether your plans will actually work based
 <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=itssagark&layout=compact&theme=tokyonight&hide_border=true" width="400"/>
 </td>
 </tr>
-</table>
+</table> -->
 
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=itssagark&theme=tokyonight&hide_border=true" width="820"/>
 </p>
 
---- -->
-
+---
+<!-- 
 ## Activity
 
 <p align="center">
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=itssagarK&theme=github-compact&hide_border=true"/>
 </p>
 
----
+--- -->
 
 ## Connect
 
