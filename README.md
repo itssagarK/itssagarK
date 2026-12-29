@@ -5,11 +5,7 @@
 <br>
 
 ## About
-
-- Full-Stack & Systems Developer pursuing a B.Tech in CSE (2024–2028).
-- Building practical web apps, offline-first mobile tools, and lightweight desktop utilities.
-- Active open-source contributor focused on strong fundamentals and user-centered solutions.
-
+I'm a B.Tech CSE student building full-stack web and mobile apps with the MERN stack and Flutter. I'm now strengthening Python, SQL and data structures, with the goal of becoming a Cloud Security / DevSecOps engineer. 
 ---
 
 ## Tech Stack
@@ -21,6 +17,14 @@
 ---
 
 ## Featured Projects
+
+### [PCS Meet Manager](https://github.com/itssagarK/meetManager) - Productivity workspace and Chrome side panel extension with built-in video calling
+
+- Independent WebRTC video calls with screen sharing and public guest rooms ([live demo](https://meetmanager-p55v.onrender.com))
+- Chrome Side Panel extension (Manifest V3) to manage tasks and meetings alongside Google Meet, Gmail, and Docs
+- Automated email invites with `.ics` calendar attachments
+- Mobile-friendly UI, keyboard shortcuts, Pomodoro timer, and one-click Slack/Teams standup export
+- Built with React, Vite, Node.js, and SQLite
 
 ### [FlowSite](https://github.com/itssagarK/flowsite) - Visual website builder that exports clean, ready-to-host HTML
 
@@ -37,13 +41,7 @@
 - Fully offline and private: no cloud uploads, no account, no telemetry
 - Built with Flutter and Dart, with APK releases on GitHub
 
-### [PCS Meet Manager](https://github.com/itssagarK/meetManager) - Productivity workspace and Chrome side panel extension with built-in video calling
 
-- Independent WebRTC video calls with screen sharing and public guest rooms ([live demo](https://meetmanager-p55v.onrender.com))
-- Chrome Side Panel extension (Manifest V3) to manage tasks and meetings alongside Google Meet, Gmail, and Docs
-- Automated email invites with `.ics` calendar attachments
-- Mobile-friendly UI, keyboard shortcuts, Pomodoro timer, and one-click Slack/Teams standup export
-- Built with React, Vite, Node.js, and SQLite
 
 ### [GitHub Helper](https://github.com/itssagarK/githubhelper) - Helps you use GitHub in many different ways
 
@@ -76,7 +74,7 @@ A practical tool designed to analyze whether your plans will actually work based
 
 ---
 
-## GitHub Stats
+<!-- ## GitHub Stats
 
 <table align="center">
 <tr>
@@ -93,7 +91,7 @@ A practical tool designed to analyze whether your plans will actually work based
 <img src="https://streak-stats.demolab.com?user=itssagark&theme=tokyonight&hide_border=true" width="820"/>
 </p>
 
----
+--- -->
 
 ## Activity
 
